@@ -1,26 +1,21 @@
-# Node.js
-node_modules/
-
-# Logs
-logs
+# npm
+node_modules
+package-lock.json
+npm-shrinkwrap.json
 *.log
-npm-debug.log*
+*.gz
+.env
 
-# Dependency directories
-pids
-logs
-*.pid
-*.seed
-*.pid.lock
+# Yarn
+yarn-error.log
+yarn.lock
 
-# Optional npm cache directory
-.npm
+# Coveralls
+.nyc_output
+coverage
 
-# Optional eslint cache
-.eslintcache
+# Benchmarking
+benchmarks/graphs
 
-# Optional REPL history
-.node_repl_history
-
-# Environment variables
-.env*
+# ignore additional files using core.excludesFile
+# https://git-scm.com/docs/gitignore
